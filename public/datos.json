@@ -1,0 +1,118 @@
+{
+  "perfil": {
+    "nombre": "Juan José Cruz",
+    "iniciales": "JC",
+    "rol": "Trafficker Digital y Desarrollador en formación",
+    "frase": "Uno el código y el marketing digital para crear experiencias web que no solo se ven bien: convierten.",
+    "descripcion": "Estudiante de séptimo semestre de Tecnología en Sistemas de Información y estratega digital. Trabajo para una empresa de Puerto Rico creando y optimizando campañas en Meta Ads, y ahora llevo esa mentalidad de datos y resultados al desarrollo web con React e Inteligencia Artificial.",
+    "foto": "/foto.jpg",
+    "ciudad": "Cali, Colombia",
+    "correo": "jjcruz@estudiante.uniajc.edu.co"
+  },
+
+  "biografia": [
+    {
+      "titulo": "Formación",
+      "texto": "Curso séptimo semestre de Tecnología en Sistemas de Información en la Institución Universitaria Antonio José Camacho."
+    },
+    {
+      "titulo": "Experiencia en marketing",
+      "texto": "Como trafficker y estratega digital gestiono pautas publicitarias en Meta para una empresa de Puerto Rico, y tengo experiencia en e-commerce."
+    },
+    {
+      "titulo": "Mi diferencial",
+      "texto": "Entiendo cómo se construye un producto digital y también cómo se vende. Mi meta es crear sitios y apps pensados para atraer clientes reales."
+    }
+  ],
+
+  "redes": [
+    { "nombre": "GitHub", "url": "https://github.com/jjcruzs", "icono": "github" },
+    { "nombre": "LinkedIn", "url": "https://www.linkedin.com/in/tu-usuario", "icono": "linkedin" },
+    { "nombre": "Instagram", "url": "https://www.instagram.com/tu-usuario", "icono": "instagram" }
+  ],
+
+  "stack": [
+    {
+      "nombre": "React",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+      "descripcion": "Librería para construir interfaces con componentes, props y hooks."
+    },
+    {
+      "nombre": "JavaScript",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+      "descripcion": "Lenguaje base de la web: funciones, arreglos, objetos y promesas."
+    },
+    {
+      "nombre": "HTML5",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+      "descripcion": "Estructura de las páginas web."
+    },
+    {
+      "nombre": "CSS3",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+      "descripcion": "Estilos, Flexbox, Grid y diseño responsive."
+    },
+    {
+      "nombre": "Vite",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg",
+      "descripcion": "Herramienta para crear y ejecutar el proyecto de React."
+    },
+    {
+      "nombre": "Git y GitHub",
+      "imagen": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+      "descripcion": "Control de versiones y trabajo con repositorios."
+    }
+  ],
+
+  "herramientasIA": [
+    {
+      "nombre": "Claude",
+      "icono": "claude",
+      "descripcion": "Asistente para planear el proyecto, generar y explicar código."
+    },
+    {
+      "nombre": "GitHub Copilot",
+      "icono": "copilot",
+      "descripcion": "Autocompletado de código dentro del editor."
+    },
+    {
+      "nombre": "Google Gemini",
+      "icono": "gemini",
+      "descripcion": "Modelo de IA que se conectará por API en el chat del portafolio."
+    }
+  ],
+
+  "estudios": [
+    {
+      "titulo": "Tecnología en Sistemas de Información (7.º semestre)",
+      "lugar": "Institución Universitaria Antonio José Camacho",
+      "fecha": "En curso"
+    },
+    {
+      "titulo": "Curso de Meta Ads, IA y Marketing",
+      "lugar": "Felipe Vergara",
+      "fecha": "Certificado"
+    }
+  ],
+
+  "experiencia": [
+    {
+      "fecha": "Actual",
+      "cargo": "Trafficker y Estratega Digital",
+      "empresa": "GoodFellads · Empresa de marketing digital",
+      "descripcion": "Planeación, lanzamiento y optimización de campañas de pauta en Meta Ads para clientes de Puerto Rico."
+    },
+    {
+      "fecha": "Anterior",
+      "cargo": "Trafficker Digital",
+      "empresa": "Level Up · Marketing digital",
+      "descripcion": "Gestión de campañas publicitarias en Meta, segmentación de audiencias y análisis de métricas."
+    },
+    {
+      "fecha": "Anterior",
+      "cargo": "E-commerce y dropshipping",
+      "empresa": "Droppi",
+      "descripcion": "Venta en línea: montaje de productos, gestión de pedidos y campañas para tiendas virtuales."
+    }
+  ]
+}
