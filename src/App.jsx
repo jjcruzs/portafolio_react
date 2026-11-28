@@ -3,6 +3,7 @@ import "./App.css";
 import { usePortafolio } from "./context/PortafolioContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import Presentacion from "./views/Presentacion";
 import EnConstruccion from "./views/EnConstruccion";
 
 function App() {
@@ -22,7 +23,7 @@ function App() {
       <Navbar vista={vista} cambiarVista={cambiarVista} />
 
       <main>
-        {vista === "inicio" && <EnConstruccion titulo="Inicio" />}
+        {vista === "inicio" && <Presentacion cambiarVista={cambiarVista} />}
         {vista === "stack" && <EnConstruccion titulo="Stack tecnológico" />}
         {vista === "proyectos" && <EnConstruccion titulo="Proyectos" />}
         {vista === "contacto" && <EnConstruccion titulo="Chat y contacto" />}
