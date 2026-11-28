@@ -364,6 +364,91 @@ main {
   }
 }
 
+.estudio {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 18px 24px;
+  margin-bottom: 14px;
+}
+
+.estudio h3 {
+  font-size: 17px;
+}
+
+.estudio p {
+  color: var(--gris);
+}
+
+.estudio-icono {
+  font-size: 30px;
+  color: var(--morado);
+  flex-shrink: 0;
+}
+
+.estudio-fecha {
+  margin-left: auto;
+  color: var(--cian);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.timeline {
+  border-left: 2px solid var(--morado);
+  margin-left: 10px;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.timeline-punto {
+  position: absolute;
+  left: -41px;
+  top: 24px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--fondo);
+  border: 4px solid var(--cian);
+}
+
+.timeline-fecha {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cian);
+  background: rgba(34, 211, 238, 0.12);
+  padding: 2px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.timeline-empresa {
+  color: var(--morado);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.timeline-item p:last-child {
+  color: var(--gris);
+}
+
+@media (max-width: 800px) {
+  .estudio {
+    flex-wrap: wrap;
+  }
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;

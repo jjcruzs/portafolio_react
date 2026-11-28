@@ -4,7 +4,9 @@ import { usePortafolio } from "./context/PortafolioContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Presentacion from "./views/Presentacion";
+import Stack from "./views/Stack";
 import EnConstruccion from "./views/EnConstruccion";
+
 
 function App() {
   const { cargando, error } = usePortafolio();
@@ -24,7 +26,7 @@ function App() {
 
       <main>
         {vista === "inicio" && <Presentacion cambiarVista={cambiarVista} />}
-        {vista === "stack" && <EnConstruccion titulo="Stack tecnológico" />}
+        {vista === "stack" && <Stack />}
         {vista === "proyectos" && <EnConstruccion titulo="Proyectos" />}
         {vista === "contacto" && <EnConstruccion titulo="Chat y contacto" />}
         {vista === "propuesta" && <EnConstruccion titulo="Propuesta de valor" />}
