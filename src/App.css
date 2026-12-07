@@ -539,6 +539,47 @@ main {
   margin-bottom: 16px;
 }
 
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+  margin-bottom: 20px;
+}
+
+.filtro-campo {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-radius: 30px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  color: var(--gris);
+}
+
+.filtro-campo input {
+  flex: 1;
+  border: none;
+  background: none;
+  color: var(--texto);
+  font-size: 15px;
+  padding: 12px 0;
+  outline: none;
+}
+
+.filtro-select {
+  padding: 12px 16px;
+  border-radius: 30px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  color: var(--texto);
+  font-size: 15px;
+  cursor: pointer;
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;
