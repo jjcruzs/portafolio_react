@@ -580,6 +580,96 @@ main {
   cursor: pointer;
 }
 
+.boton-pequeno {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.sidebar-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sidebar {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  height: 100%;
+  overflow-y: auto;
+  background: var(--tarjeta);
+  border-left: 1px solid var(--borde);
+  padding: 40px 30px;
+}
+
+.sidebar h2 {
+  font-size: 26px;
+  margin: 14px 0 10px;
+}
+
+.sidebar h3 {
+  font-size: 16px;
+  margin: 24px 0 10px;
+}
+
+.sidebar-cerrar {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--gris);
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.sidebar-cerrar:hover {
+  color: var(--texto);
+}
+
+.sidebar-descripcion {
+  color: var(--gris);
+}
+
+.sidebar-datos {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.sidebar-datos li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.sidebar-datos strong {
+  color: var(--gris);
+  font-weight: 500;
+}
+
+.sidebar-datos span {
+  text-align: right;
+}
+
+.sidebar-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--morado);
+  color: var(--texto);
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;

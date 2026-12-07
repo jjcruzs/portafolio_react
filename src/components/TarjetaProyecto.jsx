@@ -1,3 +1,6 @@
+import { FaEye } from "react-icons/fa";
+import Boton from "./Boton";
+
 function TarjetaProyecto(props) {
   const p = props.proyecto;
 
@@ -15,6 +18,11 @@ function TarjetaProyecto(props) {
 
       <div className="proyecto-pie">
         <span className="proyecto-anio">{p.anio}</span>
+        <Boton
+          texto={<><FaEye /> Ver detalle</>}
+          clase="boton-secundario boton-pequeno"
+          onClick={() => props.verDetalle(p)}
+        />
       </div>
     </article>
   );

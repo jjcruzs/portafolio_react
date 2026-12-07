@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import TarjetaProyecto from "../components/TarjetaProyecto";
 import Paginacion from "../components/Paginacion";
 import Filtros from "../components/Filtros";
+import Sidebar from "../components/Sidebar";
 
 const POR_PAGINA = 10;
 
@@ -13,6 +14,7 @@ function Proyectos() {
   const [texto, setTexto] = useState("");
   const [categoria, setCategoria] = useState("");
   const [filtro, setFiltro] = useState({ texto: "", categoria: "" });
+  const [seleccionado, setSeleccionado] = useState(null);
 
   useEffect(() => {
     fetch("/proyectos.json")
@@ -83,12 +85,14 @@ function Proyectos() {
       ) : (
         <div className="grilla">
           {visibles.map((p) => (
-            <TarjetaProyecto key={p.id} proyecto={p} />
+            <TarjetaProyecto key={p.id} proyecto={p} verDetalle={setSeleccionado} />
           ))}
         </div>
       )}
 
       <Paginacion pagina={pagina} totalPaginas={totalPaginas} cambiarPagina={cambiarPagina} />
+
+      <Sidebar proyecto={seleccionado} cerrar={() => setSeleccionado(null)} />
     </div>
   );
 }
