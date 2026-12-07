@@ -1,12 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
 :root {
-  --fondo: #0d0f1c;
-  --tarjeta: #151829;
-  --borde: #262b48;
-  --texto: #eceefb;
-  --gris: #9aa0c3;
-  --morado: #7c5cff;
-  --cian: #22d3ee;
-  --degradado: linear-gradient(135deg, #7c5cff, #22d3ee);
+  --fondo: #0a0a0a;
+  --tarjeta: #121212;
+  --suave: #1c1c1c;
+  --borde: #262626;
+  --texto: #f5f5f5;
+  --gris: #a1a1a1;
+  --principal: #c6f432;
+  --texto-boton: #0a0a0a;
+  --acento: #c6f432;
+  --header: rgba(10, 10, 10, 0.96);
+  --ok: #c6f432;
+  --pendiente: #fbbf24;
+  --error: #f87171;
+  --titulos: "Anton", "Arial Narrow", sans-serif;
 }
 
 * {
@@ -26,8 +34,17 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  line-height: 1.2;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h1,
+h2 {
+  font-family: var(--titulos);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 a {
