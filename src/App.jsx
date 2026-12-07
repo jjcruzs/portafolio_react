@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import Presentacion from "./views/Presentacion";
 import Stack from "./views/Stack";
 import Proyectos from "./views/Proyectos";
+import Propuesta from "./views/Propuesta";
 import EnConstruccion from "./views/EnConstruccion";
 
 
@@ -30,7 +31,7 @@ function App() {
         {vista === "stack" && <Stack />}
         {vista === "proyectos" && <Proyectos />}
         {vista === "contacto" && <EnConstruccion titulo="Chat y contacto" />}
-        {vista === "propuesta" && <EnConstruccion titulo="Propuesta de valor" />}
+        {vista === "propuesta" && <Propuesta cambiarVista={cambiarVista} />}
       </main>
 
       <Footer cambiarVista={cambiarVista} />
