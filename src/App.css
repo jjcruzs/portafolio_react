@@ -779,6 +779,23 @@ main {
   }
 }
 
+.grilla-pasos {
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+.cta {
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 24px;
+  border: 1px solid var(--borde);
+  background: radial-gradient(circle at 50% 100%, rgba(34, 211, 238, 0.15), transparent 60%), var(--tarjeta);
+}
+
+.cta p {
+  color: var(--gris);
+  margin-bottom: 24px;
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;
