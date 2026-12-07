@@ -1,12 +1,12 @@
-import { SiClaude, SiGithubcopilot, SiGooglegemini } from "react-icons/si";
-import { FaGraduationCap } from "react-icons/fa";
+import { SiClaude, SiGithubcopilot } from "react-icons/si";
+import { FaGraduationCap, FaRobot } from "react-icons/fa";
 import { usePortafolio } from "../context/PortafolioContext";
 import Tarjeta from "../components/Tarjeta";
 
 const iconosIA = {
   claude: <SiClaude />,
   copilot: <SiGithubcopilot />,
-  gemini: <SiGooglegemini />,
+  groq: <FaRobot />,
 };
 
 function Stack() {

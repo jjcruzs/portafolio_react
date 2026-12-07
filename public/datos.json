@@ -76,9 +76,9 @@
       "descripcion": "Autocompletado de código dentro del editor."
     },
     {
-      "nombre": "Google Gemini",
-      "icono": "gemini",
-      "descripcion": "Modelo de IA que se conectará por API en el chat del portafolio."
+      "nombre": "Groq (GPT-OSS)",
+      "icono": "groq",
+      "descripcion": "API con el modelo GPT-OSS que responde en el chat del portafolio."
     }
   ],
 
