@@ -796,6 +796,78 @@ main {
   margin-bottom: 24px;
 }
 
+.contacto-grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 30px;
+  border-radius: 24px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+}
+
+.formulario h2 {
+  font-size: 24px;
+}
+
+.formulario-fila {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--gris);
+}
+
+.campo input,
+.campo textarea {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--borde);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: var(--morado);
+}
+
+.campo-error {
+  color: #f87171;
+  font-size: 13px;
+}
+
+.formulario .boton {
+  align-self: flex-start;
+}
+
+.formulario-exito {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(52, 211, 153, 0.12);
+  color: #34d399;
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;

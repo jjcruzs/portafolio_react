@@ -7,7 +7,7 @@ import Presentacion from "./views/Presentacion";
 import Stack from "./views/Stack";
 import Proyectos from "./views/Proyectos";
 import Propuesta from "./views/Propuesta";
-import EnConstruccion from "./views/EnConstruccion";
+import Contacto from "./views/Contacto";
 
 
 function App() {
@@ -26,11 +26,11 @@ function App() {
     <div className="app">
       <Navbar vista={vista} cambiarVista={cambiarVista} />
 
-      <main>
+        <main>
         {vista === "inicio" && <Presentacion cambiarVista={cambiarVista} />}
         {vista === "stack" && <Stack />}
         {vista === "proyectos" && <Proyectos />}
-        {vista === "contacto" && <EnConstruccion titulo="Chat y contacto" />}
+        {vista === "contacto" && <Contacto />}
         {vista === "propuesta" && <Propuesta cambiarVista={cambiarVista} />}
       </main>
 
