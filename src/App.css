@@ -868,6 +868,145 @@ main {
   color: #34d399;
 }
 
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  border-radius: 24px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  overflow: hidden;
+}
+
+.chat-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.chat-encabezado h2 {
+  font-size: 18px;
+}
+
+.chat-encabezado p {
+  color: #34d399;
+  font-size: 13px;
+}
+
+.chat-avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--degradado);
+  color: white;
+  font-size: 20px;
+}
+
+.chat-borrar {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--gris);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.chat-borrar:hover {
+  color: #f87171;
+}
+
+.chat-mensajes {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.chat-vacio {
+  color: var(--gris);
+  text-align: center;
+  margin: auto 0;
+}
+
+.burbuja {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 15px;
+  white-space: pre-wrap;
+}
+
+.burbuja-usuario {
+  align-self: flex-end;
+  background: var(--degradado);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.burbuja-ia {
+  align-self: flex-start;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-bottom-left-radius: 4px;
+}
+
+.escribiendo {
+  color: var(--gris);
+  font-style: italic;
+}
+
+.chat-error {
+  color: #f87171;
+  font-size: 14px;
+  padding: 0 20px 10px;
+}
+
+.chat-formulario {
+  display: flex;
+  gap: 10px;
+  padding: 16px;
+  border-top: 1px solid var(--borde);
+}
+
+.chat-formulario input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 30px;
+  border: 1px solid var(--borde);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: 15px;
+  outline: none;
+}
+
+.chat-formulario input:focus {
+  border-color: var(--morado);
+}
+
+.chat-enviar {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: var(--degradado);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.chat-enviar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;

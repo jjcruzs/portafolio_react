@@ -1,3 +1,4 @@
+import Chat from "../components/Chat";
 import Formulario from "../components/Formulario";
 
 function Contacto() {
@@ -10,6 +11,7 @@ function Contacto() {
       </section>
 
       <section className="seccion contacto-grilla">
+        <Chat />
         <Formulario />
       </section>
     </div>
