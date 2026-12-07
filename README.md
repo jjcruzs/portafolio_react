@@ -16,7 +16,7 @@ Portafolio personal desarrollado con **React** donde presento mi perfil, mi stac
 |---|---|---|
 | **Presentación y Biografía** | Página de inicio. Muestra un banner con nombre, rol, frase, ciudad y foto de perfil, dos botones de acción, la biografía y las redes sociales. | ✅ Lista |
 | **Stack tecnológico y estudios** | Muestra las tecnologías que uso, las herramientas de IA, mis estudios y mi experiencia laboral en una línea de tiempo. | ✅ Lista |
-| **Proyectos** | Lista de proyectos en tarjetas con paginación, filtros y un panel lateral (sidebar) con el detalle del proyecto seleccionado. | 🚧 En desarrollo |
+| **Proyectos** | Lista de proyectos en tarjetas con paginación, filtros por nombre y categoría, y un panel lateral (sidebar) con el detalle del proyecto seleccionado. | ✅ Lista |
 | **Chat y contacto** | Chat conectado por API a un modelo de IA y formulario de contacto con validaciones. | 🚧 En desarrollo |
 | **Propuesta de valor** | Sección libre con un carrusel de información, una sección secundaria y footer. | 🚧 En desarrollo |
 
@@ -42,14 +42,15 @@ Todas las vistas comparten un **navbar** (menú superior) y un **footer** con in
 - [x] Estudios realizados.
 - [x] Timeline con 3 experiencias laborales.
 
-### Proyectos 🚧
-- [ ] Lista que carga inicialmente los 10 primeros proyectos.
-- [ ] Paginación de 10 elementos por página.
-- [ ] Cada proyecto se muestra como tarjeta con 5 atributos obligatorios.
-- [ ] Botón en cada tarjeta para ver el detalle con los 8 atributos.
-- [ ] El detalle se despliega en un sidebar.
-- [ ] Filtro por 2 atributos: uno con selector y otro de libre elección.
-- [ ] Botones de Filtrar y Limpiar filtros.
+### Proyectos ✅
+- [x] Cada proyecto tiene 8 atributos: nombre, categoría, descripción, tecnologías, año, estado, cliente y duración.
+- [x] Lista que carga inicialmente los 10 primeros proyectos.
+- [x] Paginación de 10 elementos por página.
+- [x] Cada proyecto se muestra como tarjeta con 5 atributos obligatorios (categoría, estado, nombre, descripción y año).
+- [x] Botón "Ver detalle" en cada tarjeta.
+- [x] El detalle con los 8 atributos se despliega en un sidebar.
+- [x] Filtro por 2 atributos: categoría (selector) y nombre (texto libre).
+- [x] Botones de Filtrar y Limpiar filtros.
 
 ### Chat y contacto 🚧
 - [ ] Conexión vía API con un modelo de inteligencia artificial.
@@ -80,7 +81,8 @@ Todas las vistas comparten un **navbar** (menú superior) y un **footer** con in
 ```
 portafolio_react/
 ├── public/
-│   ├── datos.json        → toda la información del portafolio
+│   ├── datos.json        → información del perfil, stack, estudios y experiencia
+│   ├── proyectos.json    → lista de proyectos (8 atributos cada uno)
 │   └── foto.jpg          → foto de perfil
 └── src/
     ├── main.jsx          → punto de entrada, envuelve la app en el contexto
@@ -94,15 +96,20 @@ portafolio_react/
     │   ├── Tarjeta.jsx
     │   ├── Redes.jsx
     │   ├── Navbar.jsx
-    │   └── Footer.jsx
+    │   ├── Footer.jsx
+    │   ├── TarjetaProyecto.jsx
+    │   ├── Paginacion.jsx
+    │   ├── Filtros.jsx
+    │   └── Sidebar.jsx
     └── views/
         ├── Presentacion.jsx
         ├── Stack.jsx
+        ├── Proyectos.jsx
         └── EnConstruccion.jsx
 ```
 
-### Datos (`public/datos.json`)
-Toda la información está en un archivo JSON organizado en **objetos y arreglos**: `perfil`, `biografia`, `redes`, `stack`, `herramientasIA`, `estudios` y `experiencia`. Para cambiar cualquier texto del portafolio solo se edita este archivo.
+### Datos (`public/datos.json` y `public/proyectos.json`)
+Toda la información está en archivos JSON organizados en **objetos y arreglos**. `datos.json` tiene `perfil`, `biografia`, `redes`, `stack`, `herramientasIA`, `estudios` y `experiencia`. `proyectos.json` es un arreglo con los proyectos. Para cambiar cualquier texto del portafolio solo se editan estos archivos.
 
 ### Contexto (`context/PortafolioContext.jsx`)
 - Usa **`fetch`** para traer `datos.json`. Es un proceso asíncrono con **Promesas** (`.then`, `.catch`, `.finally`).
@@ -123,12 +130,17 @@ Toda la información está en un archivo JSON organizado en **objetos y arreglos
 | `Redes` | Lista de redes sociales. Con la prop `soloIconos` muestra solo los íconos (se usa así en el footer). |
 | `Navbar` | Menú superior. Recorre un arreglo de opciones con `.map()` y resalta la vista activa. |
 | `Footer` | Pie de página con resumen del perfil, enlaces a secciones, correo y redes. |
+| `TarjetaProyecto` | Tarjeta de un proyecto con sus 5 atributos principales y el botón "Ver detalle". |
+| `Paginacion` | Botones Anterior, números de página y Siguiente. Desactiva Anterior en la primera página y Siguiente en la última. |
+| `Filtros` | Buscador por nombre, selector de categoría y botones Filtrar y Limpiar filtros. |
+| `Sidebar` | Panel lateral con los 8 atributos del proyecto. Se cierra con la X o haciendo clic en el fondo. |
 
 ### Vistas (`views/`)
 | Vista | Función |
 |---|---|
 | `Presentacion` | Banner con foto y 2 botones, biografía con tarjetas y redes sociales. |
 | `Stack` | Tecnologías, herramientas de IA, estudios y timeline de experiencia. |
+| `Proyectos` | Carga `proyectos.json` con `fetch` en un `useEffect`. Filtra con `.filter()`, calcula las páginas con `Math.ceil` y muestra 10 por página con `.slice()`. Guarda en estados la página actual, los filtros y el proyecto seleccionado. |
 | `EnConstruccion` | Vista temporal para las secciones que aún están en desarrollo. |
 
 ### Uso de Inteligencia Artificial
