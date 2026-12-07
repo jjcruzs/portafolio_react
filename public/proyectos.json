@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "nombre": "Portafolio personal en React",
+    "categoria": "Desarrollo web",
+    "descripcion": "Portafolio con mi perfil, stack tecnológico, proyectos y un chat conectado a un modelo de IA.",
+    "tecnologias": ["React", "Vite", "CSS", "Git"],
+    "anio": 2026,
+    "estado": "En progreso",
+    "cliente": "Proyecto final UNIAJC",
+    "duracion": "4 semanas"
+  },
+  {
+    "id": 2,
+    "nombre": "Sitio web GoodFellads",
+    "categoria": "Desarrollo web",
+    "descripcion": "Sitio web de la agencia de marketing digital con sus servicios y formulario de contacto.",
+    "tecnologias": ["Next.js", "React", "CSS"],
+    "anio": 2026,
+    "estado": "En progreso",
+    "cliente": "GoodFellads",
+    "duracion": "En curso"
+  },
+  {
+    "id": 3,
+    "nombre": "Chatbot de WhatsApp",
+    "categoria": "Automatización",
+    "descripcion": "Bot que responde automáticamente los mensajes de clientes por WhatsApp.",
+    "tecnologias": ["Node.js", "JavaScript", "WhatsApp"],
+    "anio": 2026,
+    "estado": "En progreso",
+    "cliente": "Proyecto personal",
+    "duracion": "En curso"
+  },
+  {
+    "id": 4,
+    "nombre": "Lista de tareas con Context",
+    "categoria": "Desarrollo web",
+    "descripcion": "Aplicación para agregar, completar, editar, filtrar y eliminar tareas usando useContext.",
+    "tecnologias": ["React", "useContext", "react-icons"],
+    "anio": 2026,
+    "estado": "Terminado",
+    "cliente": "Workshop UNIAJC",
+    "duracion": "1 semana"
+  },
+  {
+    "id": 5,
+    "nombre": "Tarjeta de países con API",
+    "categoria": "Desarrollo web",
+    "descripcion": "Tarjeta que trae los países de Europa desde una API y permite recorrerlos con botones.",
+    "tecnologias": ["React", "useEffect", "fetch"],
+    "anio": 2026,
+    "estado": "Terminado",
+    "cliente": "Parcial 2 UNIAJC",
+    "duracion": "1 semana"
+  },
+  {
+    "id": 6,
+    "nombre": "Calculadora en React",
+    "categoria": "Desarrollo web",
+    "descripcion": "Calculadora con suma, resta, multiplicación y división, con validaciones de errores.",
+    "tecnologias": ["React", "useState", "CSS"],
+    "anio": 2026,
+    "estado": "Terminado",
+    "cliente": "Parcial 2 UNIAJC",
+    "duracion": "1 semana"
+  },
+  {
+    "id": 7,
+    "nombre": "Login con react-icons",
+    "categoria": "Desarrollo web",
+    "descripcion": "Formulario de inicio de sesión con componentes reutilizables e íconos.",
+    "tecnologias": ["React", "useState", "react-icons"],
+    "anio": 2026,
+    "estado": "Terminado",
+    "cliente": "Ejercicio de clase UNIAJC",
+    "duracion": "2 días"
+  },
+  {
+    "id": 8,
+    "nombre": "Campañas de pauta en Meta Ads",
+    "categoria": "Marketing digital",
+    "descripcion": "Creación y optimización de campañas publicitarias en Facebook e Instagram para clientes de Puerto Rico.",
+    "tecnologias": ["Meta Ads", "Meta Business Suite"],
+    "anio": 2026,
+    "estado": "En progreso",
+    "cliente": "Clientes de Puerto Rico",
+    "duracion": "En curso"
+  },
+  {
+    "id": 9,
+    "nombre": "Embudo de ventas con anuncios",
+    "categoria": "Marketing digital",
+    "descripcion": "Embudo de anuncios para llevar a las personas desde conocer la marca hasta comprar.",
+    "tecnologias": ["Meta Ads", "Píxel de Meta"],
+    "anio": 2026,
+    "estado": "Terminado",
+    "cliente": "GoodFellads",
+    "duracion": "1 mes"
+  },
+  {
+    "id": 10,
+    "nombre": "Segmentación de audiencias",
+    "categoria": "Marketing digital",
+    "descripcion": "Definición de públicos por intereses, edad y ubicación para mejorar los resultados de las campañas.",
+    "tecnologias": ["Meta Ads"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Level Up",
+    "duracion": "3 semanas"
+  },
+  {
+    "id": 11,
+    "nombre": "Reportes de métricas de campañas",
+    "categoria": "Marketing digital",
+    "descripcion": "Informes con el alcance, los clics, el costo por resultado y el retorno de cada campaña.",
+    "tecnologias": ["Meta Ads", "Google Sheets"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Level Up",
+    "duracion": "2 meses"
+  },
+  {
+    "id": 12,
+    "nombre": "Estrategia de contenido para redes",
+    "categoria": "Marketing digital",
+    "descripcion": "Calendario de publicaciones y piezas para Instagram y Facebook alineadas con las campañas.",
+    "tecnologias": ["Instagram", "Facebook", "Canva"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Level Up",
+    "duracion": "1 mes"
+  },
+  {
+    "id": 13,
+    "nombre": "Tienda online de dropshipping",
+    "categoria": "E-commerce",
+    "descripcion": "Montaje de una tienda virtual con productos de proveedores y envíos gestionados por Droppi.",
+    "tecnologias": ["Droppi", "Meta Ads"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Proyecto propio",
+    "duracion": "2 meses"
+  },
+  {
+    "id": 14,
+    "nombre": "Campaña de lanzamiento de producto",
+    "categoria": "E-commerce",
+    "descripcion": "Campaña de anuncios para lanzar un producto nuevo en la tienda y medir las primeras ventas.",
+    "tecnologias": ["Meta Ads", "Droppi"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Proyecto propio",
+    "duracion": "3 semanas"
+  },
+  {
+    "id": 15,
+    "nombre": "Gestión de pedidos y envíos",
+    "categoria": "E-commerce",
+    "descripcion": "Seguimiento de pedidos, confirmación con clientes y control de devoluciones de la tienda.",
+    "tecnologias": ["Droppi", "WhatsApp"],
+    "anio": 2025,
+    "estado": "Terminado",
+    "cliente": "Proyecto propio",
+    "duracion": "2 meses"
+  }
+]

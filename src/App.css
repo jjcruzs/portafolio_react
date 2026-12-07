@@ -449,6 +449,96 @@ main {
   }
 }
 
+.proyecto {
+  display: flex;
+  flex-direction: column;
+}
+
+.proyecto h3 {
+  margin-top: 16px;
+}
+
+.proyecto p {
+  flex: 1;
+}
+
+.proyecto-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.proyecto-categoria {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cian);
+  background: rgba(34, 211, 238, 0.12);
+  padding: 2px 12px;
+  border-radius: 20px;
+}
+
+.proyecto-estado {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+.proyecto-estado.terminado {
+  color: #34d399;
+}
+
+.proyecto-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.proyecto-anio {
+  color: var(--morado);
+  font-weight: 600;
+}
+
+.paginacion {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.pagina-boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  color: var(--texto);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.pagina-boton.activa {
+  background: var(--degradado);
+  border-color: transparent;
+  color: white;
+}
+
+.pagina-boton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.resultados {
+  color: var(--gris);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
 @media (max-width: 800px) {
   .footer-contenido {
     grid-template-columns: 1fr;
